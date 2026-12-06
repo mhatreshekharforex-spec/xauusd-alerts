@@ -2,24 +2,19 @@
   "swept": {
     "month_high": false,
     "month_low": false,
-    "week_high": false,
+    "week_high": true,
     "week_low": false,
-    "day_high": false,
+    "day_high": true,
     "day_low": false,
-    "4h_high": false,
-    "4h_low": false
+    "4h_high": true,
+    "4h_low": true
   },
   "period_keys": {
     "month": "2026-11-01",
-    "week": "2026-11-23",
-    "day": "2026-12-05",
-    "4h": "2026-12-06 19:00:00"
+    "week": "2026-11-30",
+    "day": "2026-12-06",
+    "4h": "2026-12-07 03:00:00"
   },
-  "mss_pending": {
-    "direction": "bearish",
-    "level": 3790.38947,
-    "sweep_extreme": 3790.6171,
-    "swept_period": "4h"
-  },
-  "last_processed_time": "2026-12-07 00:17:00"
+  "mss_pending": null,
+  "last_processed_time": "2026-12-07 08:20:00"
 }
