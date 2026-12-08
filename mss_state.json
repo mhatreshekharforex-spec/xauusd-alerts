@@ -5,21 +5,21 @@
     "week_high": true,
     "week_low": false,
     "day_high": false,
-    "day_low": false,
+    "day_low": true,
     "4h_high": false,
-    "4h_low": true
+    "4h_low": false
   },
   "period_keys": {
     "month": "2026-11-01",
     "week": "2026-11-30",
-    "day": "2026-12-07",
-    "4h": "2026-12-08 19:00:00"
+    "day": "2026-12-08",
+    "4h": "2026-12-09 03:00:00"
   },
   "mss_pending": {
     "direction": "bullish",
-    "level": 3785.01136,
-    "sweep_extreme": 3771.30789,
-    "swept_period": "4h"
+    "level": 3761.91521,
+    "sweep_extreme": 3755.66437,
+    "swept_period": "day"
   },
-  "last_processed_time": "2026-12-08 23:23:00"
+  "last_processed_time": "2026-12-09 10:37:00"
 }
