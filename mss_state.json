@@ -7,14 +7,14 @@
     "day_high": true,
     "day_low": true,
     "4h_high": false,
-    "4h_low": true
+    "4h_low": false
   },
   "period_keys": {
     "month": "2026-11-01",
     "week": "2026-12-14",
     "day": "2026-12-20",
-    "4h": "2026-12-21 15:00:00"
+    "4h": "2026-12-21 23:00:00"
   },
   "mss_pending": null,
-  "last_processed_time": "2026-12-21 20:45:00"
+  "last_processed_time": "2026-12-22 06:31:00"
 }
